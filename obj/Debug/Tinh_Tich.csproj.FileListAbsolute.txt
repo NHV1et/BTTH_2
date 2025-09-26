@@ -1,0 +1,10 @@
+D:\Tinh_Tich\bin\Debug\Tinh_Tich.exe.config
+D:\Tinh_Tich\bin\Debug\Tinh_Tich.exe
+D:\Tinh_Tich\bin\Debug\Tinh_Tich.pdb
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.csproj.AssemblyReference.cache
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.Form1.resources
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.Properties.Resources.resources
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.csproj.GenerateResource.cache
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.csproj.CoreCompileInputs.cache
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.exe
+D:\Tinh_Tich\obj\Debug\Tinh_Tich.pdb
